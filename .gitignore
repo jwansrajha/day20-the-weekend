@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.angular/
+target/
+*.mv.db
+*.trace.db
+.env
+.DS_Store
+.idea/
+
+.env.*
+*.pem
+*.key
+kendo-ui-license.txt
