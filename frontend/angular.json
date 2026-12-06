@@ -26,7 +26,7 @@
           "configurations": {
             "pages": {
               "baseHref": "/day20-the-weekend/",
-              "index": "src/index.pages.html",
+              "index": { "input": "src/index.pages.html", "output": "index.html" },
               "fileReplacements": [
                 {
                   "replace": "src/app/event-service.ts",
