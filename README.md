@@ -13,12 +13,14 @@ No installation required. Explore, filter, and try booking or cancelling with sa
 Requirements: Node.js 22.12+ (or another Angular 21-compatible version), npm, Java 17+, and Maven.
 
 Terminal 1:
+
 ```sh
 cd backend
 mvn spring-boot:run
 ```
 
 Terminal 2:
+
 ```sh
 cd frontend
 npm ci
@@ -29,11 +31,11 @@ On the computer running both servers, open [the local app](http://localhost:4220
 
 ## Tests and build
 
-| Layer | Run from | What it covers |
-| --- | --- | --- |
-| Angular utilities, component, and service/HTTP mocks | `frontend/`: run `npm test` | 19 tests: filters and total, image selection, booking form, success and error states, cancellation, and GET/POST/DELETE requests. |
-| Real Spring Boot HTTP + SQL | `backend/`: run `mvn test` | 8 tests: event listing, server-calculated price, persistence, cancellation, unknown events and input validation. Uses a separate in-memory H2 database. |
-| Angular build | `frontend/`: run `npm run build` | Compiles the application for production. |
+| Layer                                                | Run from                         | What it covers                                                                                                                                          |
+| ---------------------------------------------------- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Angular utilities, component, and service/HTTP mocks | `frontend/`: run `npm test`      | 19 tests: filters and total, image selection, booking form, success and error states, cancellation, and GET/POST/DELETE requests.                       |
+| Real Spring Boot HTTP + SQL                          | `backend/`: run `mvn test`       | 8 tests: event listing, server-calculated price, persistence, cancellation, unknown events and input validation. Uses a separate in-memory H2 database. |
+| Angular build                                        | `frontend/`: run `npm run build` | Compiles the application for production.                                                                                                                |
 
 The Angular HTTP tests use mocked responses, not the running server. The Spring Boot suite starts a real HTTP server on a random port. A separate local smoke check exercised listing, creating and cancelling an example booking through the Angular proxy. There is no automated browser end-to-end suite or automated PostgreSQL run.
 
