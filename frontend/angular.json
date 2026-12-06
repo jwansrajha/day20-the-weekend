@@ -1,1 +1,55 @@
-{"version":1,"projects":{"weekend":{"projectType":"application","root":"","sourceRoot":"src","architect":{"build":{"builder":"@angular/build:application","options":{"browser":"src/main.ts","index":"src/index.html","tsConfig":"tsconfig.app.json","styles":["node_modules/bootstrap/dist/css/bootstrap.min.css","src/styles.css"],"assets":[{"glob":"**/*","input":"public"}]}},"serve":{"builder":"@angular/build:dev-server","options":{"buildTarget":"weekend:build"}},"test":{"builder":"@angular/build:unit-test","options":{"tsConfig":"tsconfig.spec.json","buildTarget":"weekend:build"}}}}}}
+{
+  "version": 1,
+  "projects": {
+    "weekend": {
+      "projectType": "application",
+      "root": "",
+      "sourceRoot": "src",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "browser": "src/main.ts",
+            "index": "src/index.html",
+            "tsConfig": "tsconfig.app.json",
+            "styles": [
+              "node_modules/bootstrap/dist/css/bootstrap.min.css",
+              "src/styles.css"
+            ],
+            "assets": [
+              {
+                "glob": "**/*",
+                "input": "public"
+              }
+            ]
+          },
+          "configurations": {
+            "pages": {
+              "baseHref": "/day20-the-weekend/",
+              "index": "src/index.pages.html",
+              "fileReplacements": [
+                {
+                  "replace": "src/app/event-service.ts",
+                  "with": "src/app/event-service.pages.ts"
+                }
+              ]
+            }
+          }
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "options": {
+            "buildTarget": "weekend:build"
+          }
+        },
+        "test": {
+          "builder": "@angular/build:unit-test",
+          "options": {
+            "tsConfig": "tsconfig.spec.json",
+            "buildTarget": "weekend:build"
+          }
+        }
+      }
+    }
+  }
+}

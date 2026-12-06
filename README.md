@@ -2,7 +2,13 @@
 
 A demo for discovering and booking fictional weekend experiences. The Angular UI uses **Bootstrap 5** and Signals; the Spring Boot API stores demo bookings in SQL. No real reservations, payments, or user accounts. This version does not use Kendo UI.
 
-## Run locally
+## Live demo
+
+[**Open The Weekend in your browser →**](https://jwansrajha.github.io/day20-the-weekend/)
+
+No installation required. Explore, filter, and try booking or cancelling with sample details. The GitHub Pages demo runs entirely in your browser; demo bookings reset when you reload. For the full Spring Boot + SQL app and its tests, follow the steps below.
+
+## Run the full app locally
 
 Requirements: Node.js 22.12+ (or another Angular 21-compatible version), npm, Java 17+, and Maven.
 
@@ -19,7 +25,7 @@ npm ci
 npm start
 ```
 
-Open [The Weekend](http://localhost:4220). The frontend proxies calls to the Spring Boot API on [port 8085](http://127.0.0.1:8085/api/events). The default local H2 database is created automatically. The seven generated WebP photos are stored locally, with the original SVG illustrations as fallbacks.
+On the computer running both servers, open [the local app](http://localhost:4220). The frontend proxies calls to the Spring Boot API on [port 8085](http://127.0.0.1:8085/api/events). The default local H2 database is created automatically. The seven generated WebP photos are stored locally, with the original SVG illustrations as fallbacks.
 
 ## Tests and build
 
