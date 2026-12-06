@@ -1,0 +1,6 @@
+INSERT INTO experiences SELECT 1,'Pottery & Coffee','Creative','Saturday · 10 AM','Studio 01',25,'pottery.svg','Slow mornings, warm coffee and clay-covered hands.' WHERE NOT EXISTS (SELECT 1 FROM experiences WHERE id=1);
+INSERT INTO experiences SELECT 2,'Bloom Workshop','Lifestyle','Sunday · 12 PM','The Flower Room',30,'flowers.svg','Create a seasonal bouquet and take a little joy home.' WHERE NOT EXISTS (SELECT 1 FROM experiences WHERE id=2);
+INSERT INTO experiences SELECT 3,'Cinema Under the Stars','Outdoors','Friday · 7 PM','Garden House',15,'cinema.svg','A favorite film, cozy blankets and a sky full of stars.' WHERE NOT EXISTS (SELECT 1 FROM experiences WHERE id=3);
+INSERT INTO experiences SELECT 4,'Make Your Own Candle','Creative','Thursday · 4 PM','Little Studio',20,'candle.svg','Blend your favorite scents and pour a candle of your own.' WHERE NOT EXISTS (SELECT 1 FROM experiences WHERE id=4);
+INSERT INTO experiences SELECT 5,'Sunday Picnic','Outdoors','Sunday · 9 AM','Olive Garden',18,'picnic.svg','Fresh pastries, a sunny garden and a slow morning.' WHERE NOT EXISTS (SELECT 1 FROM experiences WHERE id=5);
+INSERT INTO experiences SELECT 6,'Paint & Unwind','Creative','Saturday · 3 PM','Color House',22,'paint.svg','A relaxed afternoon of colors, brushes and conversation.' WHERE NOT EXISTS (SELECT 1 FROM experiences WHERE id=6);
